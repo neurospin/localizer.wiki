@@ -1,4 +1,6 @@
-# Brainomics exposes the Localizer dataset
+# Brainomics/Localizer
+
+### Brainomics exposes the Localizer dataset
 
 The Brainomics/Localizer database serves a subset of the _Functional Localizer_ dataset.
 
