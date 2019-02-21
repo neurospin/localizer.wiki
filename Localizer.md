@@ -1,4 +1,4 @@
-# The Localizer Dataset
+# The Localizer dataset
 
 ## Functional Localizer
 
